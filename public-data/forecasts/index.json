@@ -1,13 +1,13 @@
 {
-  "as_of_date": "2026-12-30",
+  "as_of_date": "2026-12-31",
   "conventions": {
     "expected": "Weekdays between the first record and today. Weekends carry no fix and are refused by the freshness guard by design, so they are not gaps.",
     "explained": "A gap is explained when a skip record says why no forecast was published. An unexplained gap is one nothing survives from \u2014 the job died, never ran, or was never scheduled \u2014 and is the weaker case.",
     "frozen": "A forecast freezes once its shortest horizon could have elapsed. Frozen forecasts may not be rewritten; live ones may, and git carries every version of both."
   },
   "counts": {
-    "gaps": 70,
-    "gaps_explained": 68,
+    "gaps": 71,
+    "gaps_explained": 69,
     "gaps_unexplained": 2,
     "published": 49
   },
@@ -1000,7 +1000,12 @@
       "date": "2026-12-30",
       "explained": true,
       "reason": "xauusd: did not resolve: no source answered and nothing was cached"
+    },
+    {
+      "date": "2026-12-31",
+      "explained": true,
+      "reason": "xauusd: did not resolve: no source answered and nothing was cached"
     }
   ],
-  "generated_at": "2026-12-30T08:54:58.003874+00:00"
+  "generated_at": "2026-12-31T08:53:28.504432+00:00"
 }
